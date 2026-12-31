@@ -176,6 +176,11 @@ What the sync does:
 
 Eject the player before unplugging.
 
+## Works well with Spindle
+
+[Spindle](https://github.com/stephankirchhoff/spindle-snowsky-disc) is a custom interface for the FiiO Snowsky Disc,
+a small music player with a round touchscreen. It reads the same folders, tags, covers and playlists as Music. Still a prototype.
+
 ## Saving tags
 
 Tags are saved in the background, so the app stays usable. Changing tags in a very large file
