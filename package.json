@@ -1,0 +1,64 @@
+{
+  "name": "music",
+  "productName": "Music",
+  "version": "1.0.1",
+  "description": "Music, podcast and audiobook player for Linux. Tags, covers and playlists live in your files.",
+  "author": "Stephan Kirchhoff",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/stephankirchhoff/music",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stephankirchhoff/music.git"
+  },
+  "bugs": "https://github.com/stephankirchhoff/music/issues",
+  "private": true,
+  "main": "src/main.js",
+  "desktopName": "com.stephankirchhoff.music.desktop",
+  "scripts": {
+    "start": "electron .",
+    "check": "node tools/check.js",
+    "dist": "node tools/check.js && electron-builder --linux AppImage --publish never"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.11",
+    "node-taglib-sharp": "^6.0.3"
+  },
+  "devDependencies": {
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.stephankirchhoff.music",
+    "files": [
+      "src/**/*",
+      "package.json",
+      "LICENSE"
+    ],
+    "toolsets": {
+      "appimage": "1.0.3"
+    },
+    "releaseInfo": {
+      "releaseNotesFile": "release-notes.md"
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "stephankirchhoff",
+      "repo": "music"
+    },
+    "linux": {
+      "target": "AppImage",
+      "category": "AudioVideo",
+      "icon": "src/assets/icon.png",
+      "executableName": "music",
+      "artifactName": "Music-x86_64.${ext}",
+      "desktop": {
+        "entry": {
+          "Name": "Music",
+          "GenericName": "Music Player",
+          "Comment": "Music, podcasts and audiobooks",
+          "Keywords": "music;player;podcast;audiobook;mp3;flac;sync;"
+        }
+      }
+    }
+  }
+}
