@@ -19,6 +19,15 @@ Tags, covers and playlists live in your files, not in a database.
 |---|---|
 | ![Full-screen player](docs/player.png) | ![Fix-ups](docs/fix-ups.png) |
 
+## Works well with Spindle
+
+[![Spindle on the round screen of the FiiO Snowsky Disc: player, library, album covers and focus mode](https://raw.githubusercontent.com/stephankirchhoff/spindle-snowsky-disc/main/docs/screens.png)](https://github.com/stephankirchhoff/spindle-snowsky-disc)
+
+**[Spindle](https://github.com/stephankirchhoff/spindle-snowsky-disc)** is the sister project: a custom interface for the FiiO Snowsky Disc,
+a small music player with a round touchscreen. Look after your library in Music, and the same folders, tags, covers and playlists work in Spindle.
+
+It is a prototype: you can try it in a web browser, but it does not run on the Disc yet.
+
 ## Install
 
 For Linux on 64-bit Intel and AMD computers. This downloads the latest version, checks it, and adds Music to your app menu:
@@ -175,11 +184,6 @@ What the sync does:
 - "Remove Mac leftovers" deletes hidden Mac files (.Spotlight-V100, .fseventsd, .Trashes, ._ files) after asking.
 
 Eject the player before unplugging.
-
-## Works well with Spindle
-
-[Spindle](https://github.com/stephankirchhoff/spindle-snowsky-disc) is a custom interface for the FiiO Snowsky Disc,
-a small music player with a round touchscreen. It reads the same folders, tags, covers and playlists as Music. Still a prototype.
 
 ## Saving tags
 
